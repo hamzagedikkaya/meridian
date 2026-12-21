@@ -183,6 +183,10 @@ Dashboard       (/)
 └─ Settings     (/settings)
 ```
 
+## 👤 Author
+
+Built by [Hamza Gedikkaya](https://hamzagedikkaya.github.io/). The full write-up: [Meridian: A Local-First Life OS, One Rails App Instead of Six Subscriptions](https://hamzagedikkaya.github.io/rails%20projects/self-hosted/2026/05/23/meridian.html).
+
 ## 📄 License
 
 Meridian is released under the [**PolyForm Noncommercial License 1.0.0**](LICENSE). Personal, research, educational, and other noncommercial use is free; commercial use is not granted by this license. Open an issue if you'd like to discuss a separate arrangement.

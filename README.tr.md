@@ -183,6 +183,10 @@ Dashboard       (/)
 └─ Ayarlar      (/settings)
 ```
 
+## 👤 Yazar
+
+[Hamza Gedikkaya](https://hamzagedikkaya.github.io/) tarafından geliştirildi. Ayrıntılı yazı (İngilizce): [Meridian: A Local-First Life OS, One Rails App Instead of Six Subscriptions](https://hamzagedikkaya.github.io/rails%20projects/self-hosted/2026/05/23/meridian.html).
+
 ## 📄 Lisans
 
 Meridian, [**PolyForm Noncommercial License 1.0.0**](LICENSE) altında dağıtılır. Kişisel, akademik, eğitim ve ticari olmayan her tür kullanım serbesttir; ticari kullanım bu lisansla verilmez. Farklı bir anlaşma istiyorsan issue açabilirsin.
